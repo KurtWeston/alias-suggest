@@ -1,0 +1,23 @@
+git status
+git status
+git status
+docker ps -a
+docker ps -a
+docker run --rm -it ubuntu:latest bash
+docker run --rm -it ubuntu:latest bash
+docker run --rm -it ubuntu:latest bash
+kubectl get pods --all-namespaces
+kubectl get pods --all-namespaces
+kubectl get pods --all-namespaces
+kubectl get pods --all-namespaces
+python -m pytest tests/ -v --cov=src
+python -m pytest tests/ -v --cov=src
+python -m pytest tests/ -v --cov=src
+npm run build && npm run test && npm run deploy
+npm run build && npm run test && npm run deploy
+git log --oneline --graph --all --decorate
+git log --oneline --graph --all --decorate
+find . -name '*.pyc' -delete
+ls -la
+cd ..
+pwd
